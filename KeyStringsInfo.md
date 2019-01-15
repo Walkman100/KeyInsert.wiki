@@ -52,6 +52,7 @@ To specify characters that aren't displayed when you press a key, such as ENTER 
 To specify keys combined with any combination of the SHIFT, CTRL, and ALT keys, precede the key code with one or more of the following codes:
 
 | Key     | Code |
+|---------|------|
 | SHIFT   | +    |
 | CTRL    | ^    |
 | ALT     | %    |
